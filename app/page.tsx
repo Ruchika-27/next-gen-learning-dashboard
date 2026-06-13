@@ -1,4 +1,5 @@
 import Image from "next/image";
+import HeroTile from "@/components/HeroTile";
 
 export default function Home() {
   return (
